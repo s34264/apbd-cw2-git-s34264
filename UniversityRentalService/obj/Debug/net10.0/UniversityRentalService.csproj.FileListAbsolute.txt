@@ -1,0 +1,14 @@
+C:\Users\zofia\RiderProjects\UniversityRentalService\UniversityRentalService\obj\Debug\net10.0\UniversityRentalService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zofia\RiderProjects\UniversityRentalService\UniversityRentalService\obj\Debug\net10.0\UniversityRentalService.AssemblyInfoInputs.cache
+C:\Users\zofia\RiderProjects\UniversityRentalService\UniversityRentalService\obj\Debug\net10.0\UniversityRentalService.AssemblyInfo.cs
+C:\Users\zofia\RiderProjects\UniversityRentalService\UniversityRentalService\obj\Debug\net10.0\UniversityRentalService.csproj.CoreCompileInputs.cache
+C:\Users\zofia\RiderProjects\UniversityRentalService\UniversityRentalService\bin\Debug\net10.0\UniversityRentalService.exe
+C:\Users\zofia\RiderProjects\UniversityRentalService\UniversityRentalService\bin\Debug\net10.0\UniversityRentalService.deps.json
+C:\Users\zofia\RiderProjects\UniversityRentalService\UniversityRentalService\bin\Debug\net10.0\UniversityRentalService.runtimeconfig.json
+C:\Users\zofia\RiderProjects\UniversityRentalService\UniversityRentalService\bin\Debug\net10.0\UniversityRentalService.dll
+C:\Users\zofia\RiderProjects\UniversityRentalService\UniversityRentalService\bin\Debug\net10.0\UniversityRentalService.pdb
+C:\Users\zofia\RiderProjects\UniversityRentalService\UniversityRentalService\obj\Debug\net10.0\UniversityRentalService.dll
+C:\Users\zofia\RiderProjects\UniversityRentalService\UniversityRentalService\obj\Debug\net10.0\refint\UniversityRentalService.dll
+C:\Users\zofia\RiderProjects\UniversityRentalService\UniversityRentalService\obj\Debug\net10.0\UniversityRentalService.pdb
+C:\Users\zofia\RiderProjects\UniversityRentalService\UniversityRentalService\obj\Debug\net10.0\UniversityRentalService.genruntimeconfig.cache
+C:\Users\zofia\RiderProjects\UniversityRentalService\UniversityRentalService\obj\Debug\net10.0\ref\UniversityRentalService.dll
